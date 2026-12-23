@@ -6,3 +6,11 @@
 - Downloaded GPT-2 (124M) and Qwen2.5-0.5B-Instruct from Hugging Face
 - Ran Qwen on my Mac's GPU using Hugging Face's generate(). Next: replace it with my own code
 - Lessons: run commands inside the project folder (cd ~/code/tinyserve); "no route to host" means the network dropped, not me
+
+### Notes: Karpathy "Let's build GPT" (first 40 min)
+- GPT = Generative Pre-trained Transformer
+- Tokenizer: encode text -> numbers, decode numbers -> text (character-level in the video)
+- Split data 90/10 into train and validation to check the model isn't just memorising
+- Batches: shape (B, T) = (batch size, sequence length); GPUs process many sequences at once
+- Bigram model: predicts the next token from only the previous token; simple baseline
+- Loss (cross-entropy): measures how wrong predictions are; training pushes it down
